@@ -1,0 +1,11 @@
+{
+  "fasi": 5,
+  "soggetti": [
+    {
+      "id": "gigli",
+      "nome": "Gigli",
+      "tipo": "fiore",
+      "v": "9ec59495"
+    }
+  ]
+}
