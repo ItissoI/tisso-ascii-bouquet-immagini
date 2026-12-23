@@ -5,7 +5,13 @@
       "id": "gigli",
       "nome": "Gigli",
       "tipo": "fiore",
-      "v": "f18ce4e9"
+      "v": "56b3670e"
+    },
+    {
+      "id": "campo",
+      "nome": "Misti",
+      "tipo": "fiore",
+      "v": "0a5143e5"
     }
   ]
 }
